@@ -1,126 +1,114 @@
-<!-- ===================== HEADER ===================== -->
-<div align="center">
+<!-- Keep profile-assets/ next to this file. The illustrations and animations are local SVGs. -->
+<p align="center">
+  <img src="./profile-assets/sneh.svg" width="100%" alt="Sneh Shah · Embedded systems and firmware · M.S. in Computer Engineering at UC Riverside" />
+</p>
 
-<img src="assets/header.svg" width="100%" alt="Sneh Shah header"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sneh-shah-b8177828a/"><img src="./profile-assets/linkedin.svg" height="37" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:snehshah.tech@gmail.com"><img src="./profile-assets/email.svg" height="37" alt="Email Sneh" /></a>&nbsp;
+  <a href="https://github.com/snehshah-tech-2004/Tilt-Tris"><img src="./profile-assets/code.svg" height="37" alt="AVR firmware" /></a>&nbsp;
+  <a href="https://github.com/snehshah-tech-2004/IntelliConnect#-demo-videos"><img src="./profile-assets/demos.svg" height="37" alt="Device demos" /></a>
+</p>
 
-<a href="https://github.com/snehshah-tech-2004">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=ECE+grad+%E2%86%92+MS+Computer+Engineering+%40+UC+Riverside;I+build+industrial+data+loggers+end+to+end;ESP32+%C2%B7+Raspberry+Pi+%C2%B7+PyQt5+%C2%B7+Modbus+RS-485;QUIC+filtering+on+BlueField-2+DPUs+with+DOCA+Flow;4+IEEE+papers+%C2%B7+1+Best+Paper+Award" alt="typing intro"/>
-</a>
+At **Sigma Controls**, I work on both ends of an RS-485 cable. I write the firmware that reads industrial instruments and the Windows software that turns those readings into reports.
 
-<br/>
+I'm pursuing an **M.S. in Computer Engineering at UC Riverside** after a **B.Tech in Electronics and Communication Engineering** with a Data Science minor at Nirma University.
 
-![UCR](https://img.shields.io/badge/UC%20Riverside-MS%20CompE%20'26-003DA5?style=for-the-badge)
-![Nirma](https://img.shields.io/badge/Nirma%20University-B.Tech%20ECE-8B1E3F?style=for-the-badge)
-![IEEE](https://img.shields.io/badge/IEEE-4%20Publications-00629B?style=for-the-badge&logo=ieee&logoColor=white)
-[![Mail](https://img.shields.io/badge/Email-snehshah.tech@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snehshah.tech@gmail.com)
+🟢 **Open to Summer 2027 internships** in embedded systems and firmware.
 
-</div>
+<img src="./profile-assets/numbers.svg" width="100%" alt="Over 50% lower logger hardware cost, 100+ software clients, about 9,000 PDF reports in three months, four IEEE papers" />
 
----
-
-## 👨‍💻 About
-
-- 🎓 **B.Tech ECE (Minor: Data Science)**, Nirma University, Ahmedabad → **MS Computer Engineering student, UC Riverside**
-- 🏭 Built production-grade monitoring products at **Sigma Controls**: ESP32 firmware, a Raspberry Pi cloud logger and PyQt5 desktop software
-- 🔬 Research at **IIT Gandhinagar (5G Lab)** and **ISRO Space Applications Centre**
-- 🛰️ Also into robotics, CanSat and manipulators (docs coming to my portfolio repo)
-- 📫 Open to collaboration, and happy to share source access for the private repos on request: **snehshah.tech@gmail.com**
-
----
-
-## 🚀 Featured Projects
+## <img src="./profile-assets/chip.svg" width="28" align="middle" alt="" /> Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/snehshah-tech-2004/IntelliConnect"><img src="./profile-assets/intelliconnect.svg" width="100%" alt="IntelliConnect · ESP32, C++, RS-485" /></a>
 
-### 📟 [IntelliScan](https://github.com/snehshah-tech-2004/IntelliScan)
-Desktop software for multi-channel temperature scanners: live graphs, tables, PDF reports.
+Moving my logger from a Raspberry Pi to an ESP32 cut hardware costs by **over 50%**. It polls up to 16 Modbus devices, plots live data over Wi-Fi and supports OTA updates.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?logo=qt&logoColor=white)
-![Modbus](https://img.shields.io/badge/Modbus-RS--485-orange)
+[Hardware photos](https://github.com/snehshah-tech-2004/IntelliConnect) · [Watch the demos ↗](https://github.com/snehshah-tech-2004/IntelliConnect#-demo-videos)
 
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/snehshah-tech-2004/Tilt-Tris"><img src="./profile-assets/tilt-tris.svg" width="100%" alt="Tilt-Tris · Bare-metal AVR, SPI, I²C" /></a>
 
-### 📡 [Sigma-Controls-IntelliConnect](https://github.com/snehshah-tech-2004/Sigma-Controls-IntelliConnect)
-ESP32 wireless data logger for scanners and PID controllers: SD logging, Wi-Fi web UI, OTA updates.
+Tilt the board to move a piece. Flick your wrist to rotate it. I wrote the drivers from the datasheets. The ATmega328P runs **10 state machines** on a **50 ms tick**.
 
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?logo=platformio&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+[Firmware](https://github.com/snehshah-tech-2004/Tilt-Tris) · [Tilt algorithm ↗](https://github.com/snehshah-tech-2004/Tilt-Tris/blob/4bf679bd64b1d50445e2dbd996ed6c395874b70f/src/sshah278_lab_project_tetris_final.cpp#L831-L891)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/snehshah-tech-2004/IntelliScan"><img src="./profile-assets/intelliscan.svg" width="100%" alt="IntelliScan · Python, PyQt5" /></a>
 
-### 🥧 [RPi-Modbus-Drive-Logger](https://github.com/snehshah-tech-2004/RPi-Modbus-Drive-Logger)
-Raspberry Pi Modbus RTU logger: RS-485 → CSV → auto-upload to Google Drive as Sheets.
+I built a Windows app for live temperature plots, CSV logging and PDF reports. **Over 100 clients** used it to generate **about 9,000 reports** in three months.
 
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?logo=raspberrypi&logoColor=white)
-![Google Drive](https://img.shields.io/badge/Google%20Drive-4285F4?logo=googledrive&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+[Product overview](https://github.com/snehshah-tech-2004/IntelliScan) · [Screenshots ↗](https://github.com/snehshah-tech-2004/IntelliScan#screenshots)
 
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/snehshah-tech-2004/RPi-Modbus-Drive-Logger"><img src="./profile-assets/pi-logger.svg" width="100%" alt="Raspberry Pi logger · Python, Modbus RTU, Google Drive" /></a>
 
-### 🎛️ IntelliControl *(showcase repo coming soon)*
-PyQt5 PID controller and process-monitoring software for Sigma Controls hardware.
+My Raspberry Pi logger records up to **192 channels** over RS-485. It keeps writing local CSV files during network outages and resumes Google Drive uploads when Wi-Fi returns.
 
-![PID](https://img.shields.io/badge/PID-Control-blueviolet)
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?logo=qt&logoColor=white)
+[Python source](https://github.com/snehshah-tech-2004/RPi-Modbus-Drive-Logger) · [Upload worker ↗](https://github.com/snehshah-tech-2004/RPi-Modbus-Drive-Logger/blob/1f02c41c5dd88dc7ead923e62741a7205bb78e04/Final_3_v3_Latest.py#L208-L227)
 
 </td>
 </tr>
 </table>
 
----
-
-## 📚 Publications
-
-| Venue | Paper | Link |
-|:--|:--|:--|
-| **IEEE ICC 2025** | CHILD: AI-Based E-Health Framework for Infant Sleep Disorder Identification in 5G Smart Home | [![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-11161612-00629B?logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11161612/) |
-| **IEEE AIDE 2025** 🏆 *Best Paper Award* | LIVES: XAI-based Secure UAV Communication Framework for Essential Items Delivery | [![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-10987520-00629B?logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/10987520/) |
-| **IEEE Globecom 2025** | Explainable TinyML-Based Energy Efficient Secure Telesurgery Framework for Healthcare with 6G | [![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-11637366-00629B?logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11637366/) |
-| **IEEE ICETICS 2026** | A Deep Generative Framework for Realistic Colorization of Grayscale Astronomical Images | [![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-11651143-00629B?logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11651143/) |
-
----
-
-## 🛠️ Tech I Work With
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,py,qt,arduino,raspberrypi,linux,git,github,vscode&perline=10" alt="tech stack"/>
-
-</div>
-
 <details>
-<summary><b>More detail (click to expand)</b></summary>
+<summary><b>Inside Tilt-Tris · How I kept the controls steady</b></summary>
 
-- **Embedded:** ESP32, PlatformIO, ATmega328 (bare-metal), RS-485 / Modbus RTU, SD logging, OTA updates
-- **Desktop / Backend:** Python, PyQt5, PDF/CSV reporting, license activation, Inno Setup installers
-- **Networking:** 5G, QUIC, NVIDIA BlueField-2 DPU, DOCA Flow
-- **Tooling:** Git/GitHub, Tailscale, Google Drive API
+A piece can bounce between columns when the board sits near a tilt threshold. I filtered the pitch readings and added hysteresis. From the center, the angle must pass **7°** to move one column, then drop below **3°** to move back.
+
+[Motion controls](https://github.com/snehshah-tech-2004/Tilt-Tris/blob/4bf679bd64b1d50445e2dbd996ed6c395874b70f/src/sshah278_lab_project_tetris_final.cpp#L831-L891) · [MPU-6050 I²C driver](https://github.com/snehshah-tech-2004/Tilt-Tris/blob/main/include/mpu6050.h) · [MAX7219 SPI driver](https://github.com/snehshah-tech-2004/Tilt-Tris/blob/main/include/max7219.h)
 
 </details>
 
----
+<details>
+<summary><b>More hardware · CanSat telemetry and maze robotics</b></summary>
 
-## 🔭 Currently
+- **CanSat telemetry station** — I interfaced a 9-axis IMU and a BMP280 barometer with a Raspberry Pi 4, logged readings every 10 ms and displayed them in Grafana.
+- **Robofest 4.0 maze solver** — I combined three ultrasonic sensors with IMU yaw feedback to steer a mecanum-wheel robot and designed a four-layer PCB in KiCad.
 
-- 🎓 MS Computer Engineering at **UC Riverside**
-- ⚙️ Exploring GPU programming (CUDA) and concurrent embedded design
-- 🕹️ Next up on GitHub: a Tetris game on MAX7219 LED matrices with MPU-6050 tilt control
+</details>
 
----
+## <img src="./profile-assets/tools.svg" width="28" align="middle" alt="" /> Hardware & tools
 
-<div align="center">
+<img src="./profile-assets/toolkit.svg" width="100%" alt="C · C++ · Python · ESP32 · AVR · Raspberry Pi · PyQt5 · Linux · Git" />
 
-⭐ Feel free to explore the repos above. If something looks useful, drop me a mail.
+<details>
+<summary><b>Interfaces, development tools and current interests</b></summary>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:6366f1,100:0ea5e9&section=footer" width="100%" alt="footer"/>
+- **Firmware** — UART, I²C, SPI, timers, interrupts, PWM, EEPROM and over-the-air updates
+- **Industrial communication** — RS-485, Modbus RTU, MQTT and Wi-Fi
+- **Development and debugging** — PlatformIO, KiCad, Linux, Git, Wireshark and oscilloscopes
+- **Currently exploring** — STM32 on the Nucleo-F446RE, CUDA and concurrent embedded design
 
-</div>
+</details>
+
+## <img src="./profile-assets/research.svg" width="28" align="middle" alt="" /> Research experience
+
+**IIT Gandhinagar · 5G Lab**  
+I wrote a QUIC filter in C for an NVIDIA BlueField-2 DPU. Using DOCA and DPDK, I steered UDP traffic to Arm cores and tracked destination connection IDs to detect connection migration.
+
+**Space Applications Centre · ISRO**  
+I designed a microstrip low-pass filter with a **2.475 GHz cutoff**. It fits in a 0.75-inch square and provides over 30 dBc of rejection from 7.725 to 10.125 GHz.
+
+## <img src="./profile-assets/paper.svg" width="28" align="middle" alt="" /> IEEE publications
+
+<a href="https://ieeexplore.ieee.org/document/10987520/"><img src="./profile-assets/award.svg" width="100%" alt="Best Paper Award · IEEE AIDE 2025 · LIVES, secure communication for delivery drones" /></a>
+
+| Conference | Paper on IEEE Xplore |
+| :--- | :--- |
+| **AIDE 2025** 🏆 | [LIVES: XAI-based Secure UAV Communication Framework for Essential Items Delivery](https://ieeexplore.ieee.org/document/10987520/) |
+| **GLOBECOM 2025** | [Explainable TinyML-Based Energy Efficient Secure Telesurgery Framework for Healthcare with 6G](https://ieeexplore.ieee.org/document/11637366/) |
+| **ICC 2025** | [CHILD: AI-Based E-Health Framework for Infant Sleep Disorder Identification in 5G Smart Home](https://ieeexplore.ieee.org/document/11161612/) |
+| **ICETICS 2026** | [A Deep Generative Framework for Realistic Colorization of Grayscale Astronomical Images](https://ieeexplore.ieee.org/document/11651143/) |
+
+<p align="center">
+  <a href="mailto:snehshah.tech@gmail.com"><img src="./profile-assets/contact.svg" width="100%" alt="Let's talk firmware · snehshah.tech@gmail.com" /></a>
+</p>
